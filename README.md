@@ -11,7 +11,7 @@
 🌱 Actively learning: Agentic AI, AI Engineering, and Vibe Coding (AI-assisted, fast-iteration development)
 🧩 Interested in how LLMs, RAG, and multi-agent workflows come together to build real, usable products
 💬 Ask me about: prompt engineering, LLM app workflows, or building with AI-first tools
-📫 Reach me: [add your email or LinkedIn link here]
+📫 Reach me: fayyaz.fx@gmail.com
 
 🛠️ Tech & Tools
 
